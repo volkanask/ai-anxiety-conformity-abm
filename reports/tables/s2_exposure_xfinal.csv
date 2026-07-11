@@ -1,0 +1,7 @@
+basin,exposure,count,mean,std,median
+HIGH basin,direct,3078,0.7897,0.1317,0.8052
+HIGH basin,outside risk pool,5141,0.7906,0.1319,0.8087
+HIGH basin,risk-pool contagion,3181,0.7896,0.1323,0.8052
+LOW basin,direct,1782,0.1924,0.1165,0.1758
+LOW basin,outside risk pool,2914,0.1953,0.1179,0.1838
+LOW basin,risk-pool contagion,1904,0.1944,0.1168,0.1793

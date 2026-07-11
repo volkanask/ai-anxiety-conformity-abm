@@ -1,0 +1,36 @@
+# --- Ortam / araç dosyaları ---
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.claude/
+~$*        # Word/Office geçici kilit dosyaları
+*.docx
+
+# --- İç mutfak: yayımlanmaz ---
+CLAUDE.md
+reports/manuscript*.md
+reports/manuscript*.docx
+reports/supplementary_materials*.md
+reports/supplementary_materials*.docx
+reports/notes_*.md
+reports/paper_plan*.md
+reports/analysis_*.md
+reports/figure_mapping.md
+reports/supplementary_outline.md
+build_manuscript_docx.py
+build_supplementary_docx.py
+
+# --- Telifli üçüncü-taraf belgeler: YENİDEN DAĞITILAMAZ ---
+*.pdf
+
+# --- WVS verisi: kullanım koşulları yeniden dağıtımı yasaklar ---
+# (indirme talimatı: data/README.md)
+data/wvs_2017_trust.csv
+data/wvs_2017_full.csv
+data/raw/
+
+# --- Simülasyon çıktıları: seed'li scriptlerden birebir yeniden üretilir ---
+# (arşivleme istenirse Zenodo'ya ayrı dataset kaydı olarak yüklenir)
+data/processed/*.csv
+data/processed/*.json

@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this model or code, please cite it as below."
+type: software
+title: "AI Job Anxiety ABM: Conformity-Driven Basin Selection under an Automation Shock (Turkey Calibration)"
+authors:
+  - family-names: "Askun"
+    given-names: "Volkan"
+    email: "volkanaskun@gmail.com"
+    # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"  # TODO: araştırmacı ekleyecek
+version: "1.0.0"
+date-released: "2026-07-11"
+license: MIT
+repository-code: "https://github.com/USERNAME/ai-anxiety-conformity-abm"  # TODO: GitHub repo açılınca güncellenecek
+# doi: "10.5281/zenodo.XXXXXXX"  # TODO: Zenodo release sonrası eklenecek
+keywords:
+  - agent-based-modeling
+  - conformity
+  - opinion-dynamics
+  - basin-selection
+  - AI-job-anxiety
+  - complex-adaptive-systems
+  - Turkey
+abstract: >-
+  Agent-based model of AI job anxiety diffusion under a k-dispersal conformity
+  rule (Denton, Feldman and Johannemann, 2026), with a French-DeGroot averaging
+  null model, homophilic networks (SBM / Barabasi-Albert), a personal-belief
+  anchor calibrated from World Values Survey Wave 7 Turkey, and a
+  two-dimensional automation shock. Includes the full experiment scripts for
+  Studies 1 and 2, diagnostics, robustness tests, and 113 unit and
+  integration tests. All runs are seeded and exactly reproducible.
+references:
+  - type: article
+    title: "Conformity to popular, not average, opinions: Models, data, and evolution"
+    authors:
+      - family-names: "Denton"
+        given-names: "Kaleda K."
+      - family-names: "Feldman"
+        given-names: "Marcus W."
+      - family-names: "Johannemann"
+        given-names: "Jordan F."
+    journal: "Proceedings of the National Academy of Sciences"
+    year: 2026
+    volume: 123
+    issue: 25
+    doi: "10.1073/pnas.2530712123"

@@ -1,0 +1,5 @@
+update_rule,network_type,pre_mean_x_mean,pre_mean_x_std,pre_mean_x_count,pre_F_mean,pre_F_std,pre_F_count,peak_mean_x_mean,peak_mean_x_std,peak_mean_x_count,eq_mean_x_mean,eq_mean_x_std,eq_mean_x_count,eq_F_mean,eq_F_std,eq_F_count,eq_BC_mean,eq_BC_std,eq_BC_count,eq_std_x_mean,eq_std_x_std,eq_std_x_count,high_basin_mean,high_basin_std,high_basin_count,retention_mean,retention_std,retention_count,eq_assort_mean,eq_assort_std,eq_assort_count
+conformity,ba,0.7218,0.0506,10,0.1109,0.0096,10,0.8373,0.0209,10,0.4886,0.2444,10,0.0944,0.005,10,0.4116,0.0306,10,0.1346,0.0118,10,0.5,0.527,10,-2.8338,3.1499,10,0.1842,0.014,10
+conformity,sbm,0.5131,0.2269,10,0.0994,0.0068,10,0.7276,0.2125,10,0.6592,0.2562,10,0.0795,0.0023,10,0.4306,0.024,10,0.1136,0.0087,10,0.8,0.4216,10,0.5859,1.2978,10,0.0307,0.0024,10
+degroot,ba,0.6383,0.0562,10,0.0217,0.0016,10,0.756,0.0546,10,0.6334,0.1315,10,0.0233,0.0038,10,0.3261,0.0121,10,0.0699,0.0018,10,0.9,0.3162,10,-0.0654,1.4636,10,0.1938,0.0119,10
+degroot,sbm,0.4965,0.0425,10,0.0133,0.0004,10,0.6707,0.0688,10,0.635,0.1135,10,0.015,0.0018,10,0.33,0.005,10,0.057,0.0007,10,0.9,0.3162,10,0.7454,0.6769,10,0.033,0.0025,10

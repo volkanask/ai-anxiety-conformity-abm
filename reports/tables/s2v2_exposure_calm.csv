@@ -1,0 +1,7 @@
+exposure,count,mean,std,basin
+contagion,1769,0.7494,0.1592,HIGH
+direct,1728,0.7561,0.1561,HIGH
+outside,2903,0.7614,0.153,HIGH
+contagion,6595,0.2095,0.1307,LOW
+direct,6372,0.2103,0.1319,LOW
+outside,10633,0.2107,0.1319,LOW

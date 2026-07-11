@@ -1,0 +1,37 @@
+dimension,level,basin,n,p_high_agent
+edu_class,high,HIGH basin,2151,0.9646675964667596
+edu_class,low_mid,HIGH basin,9249,0.9728619310195696
+edu_class,high,LOW basin,1221,0.011466011466011465
+edu_class,low_mid,LOW basin,5379,0.013571295779884737
+edu_class,high,all,3372,0.6195136417556346
+edu_class,low_mid,all,14628,0.6201121137544435
+cohort,18-29,HIGH basin,3594,0.9718976071229828
+cohort,30-49,HIGH basin,5505,0.9693006357856494
+cohort,50+,HIGH basin,2301,0.9752281616688396
+cohort,18-29,LOW basin,2154,0.014856081708449397
+cohort,30-49,LOW basin,3099,0.010003226847370119
+cohort,50+,LOW basin,1347,0.017817371937639197
+cohort,18-29,all,5748,0.6132567849686847
+cohort,30-49,all,8604,0.6237796373779637
+cohort,50+,all,3648,0.6217105263157895
+sex,1,HIGH basin,5852,0.971120984278879
+sex,2,HIGH basin,5548,0.971521268925739
+sex,1,LOW basin,3436,0.01338766006984866
+sex,2,LOW basin,3164,0.012958280657395701
+sex,1,all,9288,0.616817398794143
+sex,2,all,8712,0.6233930211202938
+risk_pool,False,HIGH basin,6260,0.9698083067092652
+risk_pool,True,HIGH basin,5140,0.9731517509727626
+risk_pool,False,LOW basin,3568,0.013172645739910314
+risk_pool,True,LOW basin,3032,0.013192612137203167
+risk_pool,False,all,9828,0.6225071225071225
+risk_pool,True,all,8172,0.6169848262359275
+exposure,direct,HIGH basin,3078,0.9727095516569201
+exposure,outside risk pool,HIGH basin,5141,0.9712118264929002
+exposure,risk-pool contagion,HIGH basin,3181,0.9701351776171016
+exposure,direct,LOW basin,1782,0.011784511784511785
+exposure,outside risk pool,LOW basin,2914,0.014070006863417982
+exposure,risk-pool contagion,LOW basin,1904,0.013130252100840336
+exposure,direct,all,4860,0.6203703703703703
+exposure,outside risk pool,all,8055,0.6249534450651769
+exposure,risk-pool contagion,all,5085,0.6117994100294986
