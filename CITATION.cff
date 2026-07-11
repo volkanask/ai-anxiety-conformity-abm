@@ -10,7 +10,7 @@ authors:
 version: "1.0.0"
 date-released: "2026-07-11"
 license: MIT
-repository-code: "https://github.com/USERNAME/ai-anxiety-conformity-abm"  # TODO: GitHub repo açılınca güncellenecek
+repository-code: "https://github.com/volkanask/ai-anxiety-conformity-abm"
 # doi: "10.5281/zenodo.XXXXXXX"  # TODO: Zenodo release sonrası eklenecek
 keywords:
   - agent-based-modeling
